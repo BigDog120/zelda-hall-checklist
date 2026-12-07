@@ -1,0 +1,1 @@
+{"name":"zelda-hall-checklist","version":"1.0.0","private":true,"type":"module","description":"A mobile Hall of Fallen Foes journal","scripts":{"test":"node --test","check":"node --check app.js && node --check sw.js && node --test"}}

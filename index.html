@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10221c">
+  <meta name="description" content="Your pocket checklist for all 84 Hall of Fallen Foes statues in Ocarina of Time. Enemy images, six sections, and progress saved on your phone.">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Foe Journal">
+  <title>Hall of Fallen Foes · Pocket Journal</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg">
+  <link rel="apple-touch-icon" href="./assets/icon-180.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#journal">Skip to checklist</a>
+  <header class="masthead wrap">
+    <a class="brand" href="./" aria-label="Foe Journal home"><img src="./assets/icon.svg" width="36" height="36" alt=""><span>THE FOE JOURNAL</span></a>
+    <button id="open-tools" class="icon-button" aria-label="Open journal tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14M5 12h14M5 17h14"/></svg></button>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="hero-copy"><p class="eyebrow">OCARINA OF TIME · REMAKE</p><h1 id="page-title">Hall of<br><em>Fallen Foes.</em></h1><p class="intro">Every encounter, remembered.<br>Your pocket guide to all 84 statues.</p></div>
+      <div class="hero-seal" aria-hidden="true"><svg viewBox="0 0 160 160"><circle cx="80" cy="80" r="68"/><circle cx="80" cy="80" r="56"/><path d="M80 22v14m0 88v14M22 80h14m88 0h14M80 45l13 25-13 44-13-44zM54 94h52M80 114v15"/></svg><span>THE HERO'S RECORD</span></div>
+    </section>
+    <section class="progress-panel" aria-label="Overall statue progress">
+      <div class="progress-top"><div><span class="eyebrow">YOUR COLLECTION</span><div class="progress-number"><strong id="total-found">0</strong><span>/ 84 <small>statues</small></span></div></div><span id="total-percent" class="percent">0%</span></div>
+      <progress id="total-progress" max="84" value="0" aria-label="Statues collected">0 of 84</progress>
+      <div class="progress-bottom"><span id="save-status"><i></i>Saved in this browser</span><span id="remaining-count">84 left to find</span></div>
+    </section>
+    <div id="storage-warning" class="notice" role="alert" hidden></div>
+    <div class="journal-toolbar" id="journal">
+      <label class="search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.3"/><path d="m16 16 4.5 4.5"/></svg><span class="sr-only">Search enemies</span><input id="search" type="search" placeholder="Find an enemy…" autocomplete="off" spellcheck="false"></label>
+      <div class="filters" role="group" aria-label="Filter by collection status"><button data-filter="all" class="active" aria-pressed="true">All</button><button data-filter="missing" aria-pressed="false">Missing</button><button data-filter="found" aria-pressed="false">Found</button></div>
+    </div>
+    <nav class="section-nav" aria-label="Hall sections" id="section-nav"></nav>
+    <div class="list-heading"><p class="eyebrow" id="list-label">THE SIX SECTIONS</p><span id="visible-count">84 enemies</span></div>
+    <div id="sections"></div>
+    <div id="empty-state" class="empty-state" hidden><span aria-hidden="true">◇</span><h2 id="empty-title">No enemies found</h2><p id="empty-message">Try another search or filter.</p><button id="clear-filters" class="secondary-button">Show all enemies</button></div>
+    <section class="gauntlets" aria-labelledby="gauntlet-title"><div class="list-heading"><div><p class="eyebrow">ONE MORE CHALLENGE</p><h2 id="gauntlet-title">The boss gauntlets</h2></div><span id="trial-count">0 / 3</span></div><p class="muted">Optional trials. Counted separately from your 84 statues.</p><div id="trials"></div></section>
+    <footer><p>A little journal for a legendary adventure.</p><div><button id="open-help" class="text-button">Save, backup & help</button><span aria-hidden="true">·</span><a href="https://zeldawiki.wiki/wiki/Hall_of_Fallen_Foes" target="_blank" rel="noopener noreferrer">Statue guide ↗</a></div><p class="credits">Unofficial fan checklist. Enemy images © Nintendo, sourced from Zelda Wiki.<br>Remake images where available; older reference models are labeled in image details.</p></footer>
+  </main>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+  <dialog id="image-dialog" class="image-dialog"><button class="icon-button dialog-close" data-close="image-dialog" aria-label="Close enemy details">×</button><div class="detail-art"><img id="detail-image" alt=""></div><div class="detail-body"><p class="eyebrow" id="detail-number"></p><h2 id="detail-name"></h2><p id="detail-note"></p><p class="edition" id="detail-edition"></p><a id="detail-source" target="_blank" rel="noopener noreferrer">Image source on Zelda Wiki ↗</a></div></dialog>
+  <dialog id="tools-dialog"><div class="dialog-heading"><div><p class="eyebrow">YOUR ADVENTURE</p><h2>Journal tools</h2></div><button class="icon-button" data-close="tools-dialog" aria-label="Close journal tools">×</button></div><p>Your checks save automatically in this browser on this device. They stay after you close the page. They do not automatically sync to other phones or computers.</p><div class="tool-card"><h3>Keep a backup</h3><p>Download your progress before changing phones or clearing browser data. Import a backup to add its found statues to this journal.</p><div class="tool-buttons"><button class="primary-button" id="export-progress">Download backup</button><button class="secondary-button" id="import-progress">Import backup</button></div><input id="backup-file" type="file" accept=".json,application/json" hidden></div><div class="tool-card"><h3>Keep it on your home screen</h3><p>On iPhone: open the published site in Safari, tap Share, then Add to Home Screen. On Android: use your browser's Install app or Add to Home screen option.</p><p id="offline-status" class="muted">Preparing offline access…</p></div><button id="start-reset" class="danger-button">Reset this journal</button><p class="credits">Private browsing or clearing website data can remove saved progress. Backups let you keep a copy.</p></dialog>
+  <dialog id="reset-dialog"><p class="eyebrow">START A NEW ADVENTURE</p><h2>Reset your progress?</h2><p>This clears the statue and gauntlet checkmarks in this browser. Download a backup first if you want to keep them.</p><div class="tool-buttons"><button class="secondary-button" data-close="reset-dialog">Keep my progress</button><button class="danger-button" id="confirm-reset">Reset progress</button></div></dialog>
+  <noscript><p class="notice">Please enable JavaScript to use the checklist and save your progress.</p></noscript>
+</body>
+</html>

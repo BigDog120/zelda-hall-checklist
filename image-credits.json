@@ -1,0 +1,576 @@
+[
+  {
+    "file": "assets/enemies/OoT3D_Skull_Kid_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/84/OoT3D_Skull_Kid_Model.png/56px-OoT3D_Skull_Kid_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Skull Kid",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Deku_Scrub_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/f1/OoT3D_Deku_Scrub_Model.png/93px-OoT3D_Deku_Scrub_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Deku Scrub",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Gohma_Larva_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/8/8f/OoT3D_Gohma_Larva_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Gohma Larva",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Mad_Scrub_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/3c/OoT3D_Mad_Scrub_Model.png/90px-OoT3D_Mad_Scrub_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Mad Scrub",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Deku_Baba_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c5/OoTNS2_Deku_Baba_Model.png/69px-OoTNS2_Deku_Baba_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Deku Baba",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Floormaster_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/2c/OoT3D_Floormaster_Model.png/120px-OoT3D_Floormaster_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Floormaster",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Joelle_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/4/48/OoTNS2_Joelle_Model.png/113px-OoTNS2_Joelle_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Jo, Second Born",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Beth_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/52/OoTNS2_Beth_Model.png/120px-OoTNS2_Beth_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Beth, Third Born",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Amy_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/90/OoTNS2_Amy_Model.png/120px-OoTNS2_Amy_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Amy, Fourth Born",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Wallmaster_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/a/a1/OoT3D_Wallmaster_Model.png/108px-OoT3D_Wallmaster_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Wallmaster",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Wolfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/4/46/OoTNS2_Wolfos_Model.png/120px-OoTNS2_Wolfos_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Wolfos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Meg_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/6/60/OoTNS2_Meg_Model.png/120px-OoTNS2_Meg_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Meg, Firstborn",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Stalfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/1/12/OoTNS2_Stalfos_Model.png/120px-OoTNS2_Stalfos_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Stalfos (Forest Temple)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Gohma_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/92/OoTNS2_Gohma_Introduction.png/120px-OoTNS2_Gohma_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Gohma",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Phantom_Ganon_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/f1/OoTNS2_Phantom_Ganon_Introduction.png/120px-OoTNS2_Phantom_Ganon_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Phantom Ganon",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Fire_Keese_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c6/OoT3D_Fire_Keese_Model.png/120px-OoT3D_Fire_Keese_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Fire Keese",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Baby_Dodongo_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/8e/OoT3D_Baby_Dodongo_Model.png/120px-OoT3D_Baby_Dodongo_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Baby Dodongo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Torch_Slug_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/1/13/OoTNS2_Torch_Slug_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Torch Slug",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Armos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/99/OoT3D_Armos_Model.png/71px-OoT3D_Armos_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Armos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Beamos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/71/OoTNS2_Beamos_Model.png/67px-OoTNS2_Beamos_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Beamos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Red_Bubble_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/a/a2/OoT3D_Red_Bubble_Model.png/115px-OoT3D_Red_Bubble_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Red Bubble",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Red_Tektite_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d0/OoTNS2_Red_Tektite_Model.png/120px-OoTNS2_Red_Tektite_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Red Tektite",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Dodongo_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/8a/OoT3D_Dodongo_Model.png/120px-OoT3D_Dodongo_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Dodongo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Flying_Tile_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/2b/OoT3D_Flying_Tile_Model.png/120px-OoT3D_Flying_Tile_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Flying Tile",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Trap_Door_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/81/OoT3D_Trap_Door_Model.png/75px-OoT3D_Trap_Door_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "False Door (Spirit Temple)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Lizalfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/0/01/OoTNS2_Lizalfos_Model.png/87px-OoTNS2_Lizalfos_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Lizalfos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Flare_Dancer_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/1/12/OoT3D_Flare_Dancer_Model.png/104px-OoT3D_Flare_Dancer_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Flare Dancer",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Dinolfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/7c/OoTNS2_Dinolfos_Model.png/72px-OoTNS2_Dinolfos_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Dinolfos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_King_Dodongo_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/5d/OoTNS2_King_Dodongo_Introduction.png/120px-OoTNS2_King_Dodongo_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "King Dodongo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Volvagia_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/df/OoTNS2_Volvagia_Introduction.png/120px-OoTNS2_Volvagia_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Volvagia",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Tailpasaran_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/6/62/OoT3D_Tailpasaran_Model.png/101px-OoT3D_Tailpasaran_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Tailpasaran",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Shabom_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/4/40/OoT3D_Shabom_Model.png/117px-OoT3D_Shabom_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Shabom",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Bari_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/21/OoT3D_Bari_Model.png/99px-OoT3D_Bari_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Bari",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Biri_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/6/6e/OoTNS2_Biri_Model.png/92px-OoTNS2_Biri_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Biri",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Stinger_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e0/OoT3D_Stinger_Model.png/120px-OoT3D_Stinger_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Stinger",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Ice_Keese_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e0/OoT3D_Ice_Keese_Model.png/85px-OoT3D_Ice_Keese_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Ice Keese",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Shell_Blade_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/b/b9/OoTNS2_Shell_Blade_Model.png/79px-OoTNS2_Shell_Blade_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Shell Blade",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Blue_Tektite_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/89/OoTNS2_Blue_Tektite_Model.png/120px-OoTNS2_Blue_Tektite_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Blue Tektite",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Freezard_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/82/OoT3D_Freezard_Model.png/64px-OoT3D_Freezard_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Freezard",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Spike_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c5/OoT3D_Spike_Model.png/120px-OoT3D_Spike_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Spike",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Octorok_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/8d/OoT3D_Octorok_Model.png/107px-OoT3D_Octorok_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Octorok",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Big_Octo_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e5/OoT3D_Big_Octo_Model.png/120px-OoT3D_Big_Octo_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Big Octo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Dark_Link_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/1/14/OoT3D_Dark_Link_Model.png/69px-OoT3D_Dark_Link_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Dark Link",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_White_Wolfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/a/aa/OoT3D_White_Wolfos_Model.png/120px-OoT3D_White_Wolfos_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "White Wolfos",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Barinade_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/dc/OoTNS2_Barinade_Introduction.png/120px-OoTNS2_Barinade_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Barinade",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Morpha_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d8/OoTNS2_Morpha_Introduction.png/120px-OoTNS2_Morpha_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Morpha",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Flying_Pot_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/8c/OoT3D_Flying_Pot_Model.png/86px-OoT3D_Flying_Pot_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Flying Pot",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Guay_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/c0/OoT3D_Guay_Model.png/120px-OoT3D_Guay_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Guay",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Green_Bubble_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/f9/OoT3D_Green_Bubble_Model.png/73px-OoT3D_Green_Bubble_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Green Bubble (large)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Leever_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/cb/OoTNS2_Leever_Model.png/120px-OoTNS2_Leever_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Leever (regular)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_White_Bubble_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/fe/OoT3D_White_Bubble_Model.png/120px-OoT3D_White_Bubble_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "White Bubble",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Like_Like_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/0/01/OoT3D_Like_Like_Model.png/96px-OoT3D_Like_Like_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Like Like",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Anubis_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/0/05/OoT3D_Anubis_Model.png/48px-OoT3D_Anubis_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Anubis",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT_Leever_Model_2.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/25/OoT_Leever_Model_2.png/104px-OoT_Leever_Model_2.png",
+    "edition": "Ocarina of Time reference",
+    "subject": "Leever (large purple)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Gerudo_Guard_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/b/b7/OoT3D_Gerudo_Guard_Model.png/41px-OoT3D_Gerudo_Guard_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Gerudo Thief",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Iron_Knuckle_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/b/b5/OoT3D_Iron_Knuckle_Model.png/120px-OoT3D_Iron_Knuckle_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Iron Knuckle (Spirit Temple)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Iron_Knuckle_Model_2.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/34/OoTNS2_Iron_Knuckle_Model_2.png/97px-OoTNS2_Iron_Knuckle_Model_2.png",
+    "edition": "Switch 2 remake",
+    "subject": "Iron Knuckle (Nabooru)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Twinrova_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/77/OoTNS2_Twinrova_Introduction.png/120px-OoTNS2_Twinrova_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Twinrova",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_ReDead_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/4/4d/OoT3D_ReDead_Model.png/46px-OoT3D_ReDead_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "ReDead",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Keese_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/4/4e/OoT3D_Keese_Model.png/120px-OoT3D_Keese_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Keese",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Blue_Bubble_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/95/OoT3D_Blue_Bubble_Model.png/85px-OoT3D_Blue_Bubble_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Blue Bubble",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Gibdo_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/3/3d/OoT3D_Gibdo_Model.png/47px-OoT3D_Gibdo_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Gibdo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Sharp_the_Elder_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/75/OoT3D_Sharp_the_Elder_Model.png/120px-OoT3D_Sharp_the_Elder_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Sharp the Elder",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Poe_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/c/ce/OoT3D_Poe_Model.png/120px-OoT3D_Poe_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Poe (Kakariko Graveyard)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Big_Poe_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d7/OoTNS2_Big_Poe_Model.png/120px-OoTNS2_Big_Poe_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Big Poe",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Poe_Model_2.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/7/74/OoT3D_Poe_Model_2.png/120px-OoT3D_Poe_Model_2.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Poe (Hyrule Field)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Flat_the_Younger_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e4/OoT3D_Flat_the_Younger_Model.png/120px-OoT3D_Flat_the_Younger_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Flat the Younger",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Stalfos_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/6/64/OoT3D_Stalfos_Model.png/119px-OoT3D_Stalfos_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Stalfos (Shadow/Spirit Temples)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Dead_Hand_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/9/90/OoT3D_Dead_Hand_Model.png/120px-OoT3D_Dead_Hand_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Dead Hand",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Bongo_Bongo_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e9/OoTNS2_Bongo_Bongo_Introduction.png/120px-OoTNS2_Bongo_Bongo_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Bongo Bongo",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Peahat_Larva_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/6/67/OoTNS2_Peahat_Larva_Model.png/120px-OoTNS2_Peahat_Larva_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Peahat Larva",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Skullwalltula_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/59/OoT3D_Skullwalltula_Model.png/86px-OoT3D_Skullwalltula_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Skullwalltula",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Skulltula_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/5/54/OoTNS2_Skulltula_Model.png/120px-OoTNS2_Skulltula_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Skulltula",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Gold_Skulltula_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/f3/OoTNS2_Gold_Skulltula_Model.png/95px-OoTNS2_Gold_Skulltula_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Gold Skulltula",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Stalchild_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/b/b0/OoTNS2_Stalchild_Model.png/120px-OoTNS2_Stalchild_Model.png",
+    "edition": "Switch 2 remake",
+    "subject": "Stalchild",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Peahat_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/d/d0/OoT3D_Peahat_Model.png/120px-OoT3D_Peahat_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Peahat",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Moblin_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/2/2c/OoT3D_Moblin_Model.png/70px-OoT3D_Moblin_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Moblin",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Club_Moblin_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/e5/OoT3D_Club_Moblin_Model.png/93px-OoT3D_Club_Moblin_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Great Moblin",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Business_Scrub_Model.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/f/f8/OoT3D_Business_Scrub_Model.png/84px-OoT3D_Business_Scrub_Model.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Business Scrub",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoT3D_Iron_Knuckle_Model_3.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/e/ea/OoT3D_Iron_Knuckle_Model_3.png/120px-OoT3D_Iron_Knuckle_Model_3.png",
+    "edition": "Ocarina of Time 3D reference",
+    "subject": "Iron Knuckle (Ganon's Castle)",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Ganondorf_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/b/b3/OoTNS2_Ganondorf_Introduction.png/120px-OoTNS2_Ganondorf_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Ganondorf",
+    "credit": "Nintendo, via Zelda Wiki"
+  },
+  {
+    "file": "assets/enemies/OoTNS2_Ganon_Introduction.png",
+    "source": "https://cdn.wikimg.net/en/zeldawiki/images/thumb/8/87/OoTNS2_Ganon_Introduction.png/120px-OoTNS2_Ganon_Introduction.png",
+    "edition": "Switch 2 remake",
+    "subject": "Ganon",
+    "credit": "Nintendo, via Zelda Wiki"
+  }
+]
